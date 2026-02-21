@@ -1,0 +1,27 @@
+body{
+    margin:0;
+    background:linear-gradient(135deg, #dbeafe, #fbcfe8);
+    font-family:Arial;
+}
+
+.container{
+    width:600px;
+    margin:50px auto;
+    display:grid;
+    grid-template-rows: 80px 200px 80px;
+    gap:10px;
+}
+
+.header, .footer{
+    background:#bfbfbf;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.content{
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
